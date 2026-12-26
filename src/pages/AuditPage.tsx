@@ -112,8 +112,8 @@ export function AuditPage() {
                       <span className="font-mono-num font-semibold text-[#141B29]">{r.id}</span>
                       <span className="block text-[#4B5565]">{r.name}</span>
                     </td>
-                    <td className="py-3 px-4 font-mono-num text-[#4B5565] max-w-[230px]">{r.expected}</td>
-                    <td className="py-3 px-4 font-mono-num text-[#141B29] max-w-[260px]">{r.actual}</td>
+                    <td className="py-3 px-4 font-mono-num text-[#4B5565] max-w-[230px] break-words">{r.expected}</td>
+                    <td className="py-3 px-4 font-mono-num text-[#141B29] max-w-[260px] break-words">{r.actual}</td>
                     <td className="py-3 px-4 font-mono-num">
                       {r.ruleIds.length > 0 ? r.ruleIds.join(', ') : 'None'}
                     </td>

@@ -26,31 +26,31 @@ export function LandingPage() {
             StitchPath parses messy buyer messages into exact BOM deltas, runs integer-cent FOB and CM math,
             flags Chattogram vessel cutoff risk, and requires human merchandiser sign-off before risky change orders lock.
           </p>
-          <div className="flex flex-wrap gap-3 pt-1">
+          <div className="flex flex-wrap items-center gap-2.5 pt-1">
             <Link
               to="/app"
-              className="stitch-btn-primary px-5 py-2.5 rounded-md text-sm font-semibold inline-flex items-center gap-2"
+              className="stitch-btn-primary px-4 py-2.5 rounded-md text-sm font-semibold inline-flex items-center gap-2 whitespace-nowrap"
             >
               Open Workbench
               <ArrowRight className="w-4 h-4" />
             </Link>
             <Link
               to="/demo-user"
-              className="stitch-btn-secondary px-5 py-2.5 rounded-md text-sm font-semibold"
+              className="stitch-btn-secondary px-4 py-2.5 rounded-md text-sm font-semibold whitespace-nowrap"
             >
-              Guided Walkthrough
+              Walkthrough
             </Link>
             <Link
               to="/features"
-              className="px-4 py-2.5 rounded-md text-sm font-semibold text-[#141B29] hover:bg-[#EFECE5] transition-colors"
+              className="px-3 py-2.5 rounded-md text-sm font-semibold text-[#141B29] hover:bg-[#EFECE5] transition-colors whitespace-nowrap"
             >
-              F1-F10 Matrix
+              F1-F10
             </Link>
             <Link
               to="/pitchdeck"
-              className="px-4 py-2.5 rounded-md text-sm font-semibold text-[#B84A27] hover:bg-[#EFECE5] transition-colors"
+              className="px-3 py-2.5 rounded-md text-sm font-semibold text-[#B84A27] hover:bg-[#EFECE5] transition-colors whitespace-nowrap"
             >
-              US$100M Projection
+              US$100M Plan
             </Link>
           </div>
 

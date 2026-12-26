@@ -75,7 +75,7 @@ export function runAllEvaluations(rules: DomainRule[], policy: PolicyConfig): Ev
         id: 'E3',
         name: 'Missing GSM/ETD Null-Preservation',
         expected: 'gsm_new=null, etd_shift_days=null in unknown_fields (R-05)',
-        actual: `gsm_new=${String(parsed.extracted.gsm_new)}, etd_shift_days=${String(parsed.extracted.etd_shift_days)}, unknown=[${parsed.extracted.unknown_fields.join(',')}]`,
+        actual: `gsm_new=${String(parsed.extracted.gsm_new)}, etd_shift_days=${String(parsed.extracted.etd_shift_days)}, unknown=[${parsed.extracted.unknown_fields.join(', ')}]`,
         ruleIds: parsed.ruleIds,
         passed,
       };

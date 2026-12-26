@@ -72,10 +72,19 @@ export function CostWaterfallChart({ costing }: { costing: CostingBreakdown }) {
           strokeWidth="1.5"
           strokeDasharray="5 4"
         />
+        <rect
+          x={padL + 4}
+          y={yPos(costing.target_fob_cents) - 18}
+          width="102"
+          height="14"
+          rx="3"
+          fill="#FFFFFF"
+          fillOpacity="0.92"
+        />
         <text
-          x={chartW - padR}
-          y={yPos(costing.target_fob_cents) - 6}
-          textAnchor="end"
+          x={padL + 8}
+          y={yPos(costing.target_fob_cents) - 7}
+          textAnchor="start"
           fontSize="10"
           fill="#B84A27"
           fontWeight="600"

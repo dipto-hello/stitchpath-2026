@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@theme {
+  --color-canvas: #f7f5f0;
+  --color-surface: #ffffff;
+  --color-hairline: #e2ddd3;
+  --color-hairline-strong: #cbc4b6;
+  --color-ink: #141b29;
+  --color-muted: #4b5565;
+  --color-terracotta: #b84a27;
+  --color-terracotta-hover: #9a3b1e;
+  --color-sage: #1f6e52;
+  --color-amber: #b45309;
+  --color-crimson: #b91c1c;
+
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+:root {
+  --bg-canvas: #f7f5f0;
+  --bg-surface: #ffffff;
+  --border-hairline: #e2ddd3;
+  --ink-primary: #141b29;
+  --ink-muted: #4b5565;
+  --accent-terracotta: #b84a27;
+  --accent-terracotta-hover: #9a3b1e;
+  --status-sage: #1f6e52;
+  --status-amber: #b45309;
+  --status-crimson: #b91c1c;
+}
+
+html,
+body {
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: var(--font-display);
+  font-optical-sizing: auto;
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-terracotta);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Subtle ledger pattern for landing accent band */
+.ledger-rule {
+  border-color: var(--border-hairline);
+}
+
+.stitch-btn-primary {
+  background-color: var(--accent-terracotta);
+  color: #ffffff;
+  transition: background-color 140ms ease;
+}
+.stitch-btn-primary:hover {
+  background-color: var(--accent-terracotta-hover);
+}
+.stitch-btn-primary:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.stitch-btn-secondary {
+  background-color: #ffffff;
+  color: var(--ink-primary);
+  border: 1px solid #cbc4b6;
+  transition: background-color 140ms ease, border-color 140ms ease;
+}
+.stitch-btn-secondary:hover {
+  background-color: #f0ece4;
+  border-color: var(--ink-primary);
+}

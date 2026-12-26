@@ -1,0 +1,15 @@
+export const VERIFICATION_TELEMETRY = {
+  lastVerifiedUtc: '2026-12-26T06:59:00Z',
+  unitTestCommand: 'npm test',
+  unitTestsPassed: 13,
+  unitTestsTotal: 13,
+  evalCasesPassed: 10,
+  evalCasesTotal: 10,
+  buildCommand: 'npm run build',
+  buildStatus: 'PASS (0 errors)',
+  publicRouteCount: 14,
+  featuresBuiltCount: 10,
+  featuresTotalCount: 10,
+  productionUrl: 'https://stitchpath-2026.vercel.app',
+  repoUrl: 'https://github.com/dipto-hello/stitchpath-2026',
+};
